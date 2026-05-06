@@ -1,0 +1,73 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace lesson_1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            string name = "Lina"; // строка
+
+            Console.WriteLine("введи температуру в цельсиях");
+            int c = Convert.ToInt32(Console.ReadLine());
+            double f = c * 1.8 + 32;
+            Console.WriteLine($"В фарингейтах{f}");
+        }
+    }
+}
+
+// новый код
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace lina
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            string l = "lina"; ///строка
+            int i = 6;// целая цифра
+            int e = 64;
+            Console.WriteLine(i+e);
+            byte a = 255;// байт это очень маленькие цифры
+
+            long b = 7598375897593497694;// very long numbers
+
+            float c = 1.57890567f; // 7 знаков после запятой 
+            Console.WriteLine();
+            double d = 3.4557839749747456; // 15 знаков после запятой 
+            Console.WriteLine(d);
+
+            char sybol = 'a'; // один символ
+             
+            Console.WriteLine(sybol);
+            
+            bool ochoto = false; //непрада 
+            bool ass = true; //правда
+            //черная штука при запуске - консоль
+            Console.WriteLine("write your name!");
+            string name  = Console.ReadLine();// пользователь вводит что-то
+
+            Console.WriteLine("write your age");
+            int age = Convert.ToInt32(Console.ReadLine());// конвер показывает в какой тип хранить переменную
+            Console.WriteLine("write your proffetion");
+            string pro= Console.ReadLine();
+
+            Console.WriteLine($"Hello, {name}, тебе {age} лет, ты работаешь {pro} ");
+
+
+
+
+
+
+        }
+    }
+}
